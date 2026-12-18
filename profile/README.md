@@ -1,0 +1,43 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ProdRescue/.github/main/assets/banner.jpg" alt="ProdRescue — Production Engineering, System Design, Staff Architecture" width="100%" />
+</p>
+
+<h3 align="center">Production-grade handbooks, runnable failure labs, and Staff+ architecture systems for backend engineers.</h3>
+
+<p align="center">
+  <a href="https://devrimozcay.gumroad.com?utm_source=github&utm_medium=org-profile&utm_campaign=prodrescue-org"><strong>Full Engineering Systems</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://medium.com/@devrimozcay"><strong>Medium</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://devrimozcay1.substack.com/"><strong>Substack</strong></a>
+</p>
+
+---
+
+### What We Publish
+
+ProdRescue builds technical handbooks, runnable fault-injection labs, and interview preparation systems written from the perspective of Senior, Staff, and Principal backend engineers. Every repository here is CI-tested, free of generic fluff, and focused on real production trade-offs: capacity math, failure modes, incident triage, and leveling signals.
+
+### Flagship Repositories
+
+| Track | Repository | What's Inside |
+| :--- | :--- | :--- |
+| **System Design** | [`system-design-interview-handbook`](https://github.com/ProdRescue/system-design-interview-handbook) | Staff-level worked designs with Mermaid diagrams, ADRs, failure follow-ups, evaluation rubric, and a tested Java 21 capacity estimation CLI |
+| **Staff & Principal Loops** | [`staff-engineer-interview-guide`](https://github.com/ProdRescue/staff-engineer-interview-guide) | Senior vs. Staff vs. Principal leveling matrix, architecture & behavioral loop guides, STAR-IT stories, RFC & promo templates, and a story-readiness CLI |
+| **Production Reliability** | [`production-engineering-labs`](https://github.com/ProdRescue/production-engineering-labs) | Runnable outage simulations (connection pool exhaustion, retry storms, cache stampedes, memory leaks), triage playbooks, and postmortem templates *(publishing now)* |
+| **JVM & Java 21** | [`senior-java-interview-questions`](https://github.com/ProdRescue/senior-java-interview-questions) | Deep-dive JVM, GC, concurrency, Virtual Threads, and Spring production pitfall guides with runnable Java 21 test suites *(publishing now)* |
+
+### Full Engineering Systems
+
+When you need the complete playbooks, extended worked designs, incident case files, or full interview preparation libraries behind these repositories, explore the complete catalog on [ProdRescue Gumroad](https://devrimozcay.gumroad.com?utm_source=github&utm_medium=org-profile&utm_campaign=prodrescue-org):
+
+- [Senior Backend Engineer Complete Library](https://devrimozcay.gumroad.com/l/eejrsm?utm_source=github&utm_medium=org-profile&utm_campaign=prodrescue-org) — Full multi-track backend, system design, and production reliability system
+- [Staff Engineer Interview Prep Bundle](https://devrimozcay.gumroad.com/l/oordy?utm_source=github&utm_medium=org-profile&utm_campaign=prodrescue-org) — Complete Staff/Principal system design, behavioral, and leadership loop prep
+- [Production Incident Bundle for Backend Engineers](https://devrimozcay.gumroad.com/l/epxiu?utm_source=github&utm_medium=org-profile&utm_campaign=prodrescue-org) — Runnable failure labs, outage case files, and pre-deploy checklists
+- [FAANG Interview Prep Library](https://devrimozcay.gumroad.com/l/lwdrfn?utm_source=github&utm_medium=org-profile&utm_campaign=prodrescue-org) — L5/L6 coding, system design, and loop simulation systems
+
+---
+
+<p align="center">
+  Founded by <a href="https://github.com/Devrim0"><strong>Devrim Ozcay</strong></a> &middot; Production Systems Engineer &amp; Founder, ProdRescue
+</p>
